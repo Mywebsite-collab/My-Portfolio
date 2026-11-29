@@ -289,8 +289,7 @@
                             <div class="project-links">
                                 ${project.live ? `<a href="${live}" target="_blank" rel="noopener noreferrer">عرض مباشر</a>` : ''}
                                 ${github ? `<a href="${github}" target="_blank" rel="noopener noreferrer">GitHub</a>` : ''}
-                                ${caseStudy ? `<a href="${caseStudy}">دراسة حالة</a>` : ''}
-                                ${payment ? `<a href="${payment}">الشراء الآن</a>` : ''}
+                                ${caseStudy ? `<a href="${caseStudy}">دراسة حالة</a>` : payment ? `<a href="${payment}">الشراء الآن</a>` : ''}
                             </div>
                         </div>
                     </article>
